@@ -1,5 +1,12 @@
 [
   {
+    "id": "2026-11-29-jutro",
+    "createdAt": "2026-11-29T09:29:56.350Z",
+    "topic": "string length",
+    "lessonTitle": "Duzina stringa: length",
+    "taskTitle": "Popravi brojanje znakova"
+  },
+  {
     "id": "2026-11-28-vece",
     "createdAt": "2026-11-28T19:00:51.748Z",
     "topic": "string sabloni",

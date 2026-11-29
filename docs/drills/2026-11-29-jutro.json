@@ -1,0 +1,33 @@
+{
+  "topic": "string length",
+  "lesson": {
+    "title": "Duzina stringa: length",
+    "body": "Svaki string ima svojstvo `length` koje kaze koliko znakova ima u njemu. Svojstvo je vrednost zakacena za string, pa se pise bez zagrada: `text.length`, a ne `text.length()`. Ako ipak dodas zagrade, JavaScript prijavi gresku `is not a function`, jer pokusava da broj pozove kao funkciju. Razmaci se takodje broje, a prazan string `\"\"` ima duzinu `0`.\n\n```js\nconst name = \"Ana\";\nconsole.log(name.length); // 3\nconsole.log(\"hi there\".length); // 8\n```\n\nU praksi se koristi da proveris da li je polje u formi prazno ili da li je lozinka dovoljno dugacka."
+  },
+  "task": {
+    "title": "Popravi brojanje znakova",
+    "brief": "Funkcija `charCount` treba da vrati koliko znakova ima tekst, ali puca sa greskom `text.length is not a function`. Ispravi liniju oznacenu sa `// ovde`. Primeri: `charCount(\"Ana\")` vraca `3`, a `charCount(\"zdravo svete\")` vraca `12`.",
+    "signature": "function charCount(text)",
+    "starter": "function charCount(text) {\n  return text.length(); // ovde\n}",
+    "tests": [
+      {
+        "name": "\"Ana\" ima 3 znaka",
+        "code": "assert.equal(charCount(\"Ana\"), 3);"
+      },
+      {
+        "name": "razmak se broji: \"zdravo svete\" ima 12 znakova",
+        "code": "assert.equal(charCount(\"zdravo svete\"), 12);"
+      },
+      {
+        "name": "prazan string ima duzinu 0",
+        "code": "assert.equal(charCount(\"\"), 0);"
+      }
+    ]
+  },
+  "answer": "function charCount(text) {\n  return text.length;\n}",
+  "explanation": "`length` je svojstvo, a ne funkcija, pa se cita bez zagrada. Sa zagradama JavaScript pokusava da pozove broj kao funkciju i baca gresku. Razmak se broji kao znak, zato `\"zdravo svete\"` ima 12 znakova.",
+  "format": "debug",
+  "id": "2026-11-29-jutro",
+  "createdAt": "2026-11-29T09:29:56.350Z",
+  "slot": "jutro"
+}
