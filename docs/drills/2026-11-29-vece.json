@@ -1,0 +1,33 @@
+{
+  "topic": "string includes",
+  "lesson": {
+    "title": "includes: da li tekst sadrzi nesto",
+    "body": "`includes` proverava da li se jedan tekst nalazi unutar drugog. Pise se posle stringa, sa tackom, a u zagradi ide ono sto trazis. Odgovor je uvek `true` (ima ga) ili `false` (nema ga).\n\n```js\nconst email = \"ana@gmail.com\";\nemail.includes(\"@\");     // true\nemail.includes(\"yahoo\"); // false\n```\n\nVelika i mala slova se razlikuju, pa `\"Ana\".includes(\"ana\")` daje `false`. U praksi ovim proveravas unos, na primer da li email ima `@` ili da li poruka sadrzi neku rec."
+  },
+  "task": {
+    "title": "Da li tekst sadrzi rec?",
+    "brief": "Funkcija `hasWord` treba da vrati `true` ako se `word` nalazi u `text`, a `false` ako se ne nalazi. Izaberi jednu od tri ponudjene varijante (A, B ili C) i upisi je umesto `// ovde`.\n\nPrimeri:\n- `hasWord(\"dobar dan\", \"dan\")` vraca `true`\n- `hasWord(\"dobar dan\", \"noc\")` vraca `false`",
+    "signature": "function hasWord(text, word)",
+    "starter": "// A: word.includes(text)\n// B: text.includes(word)\n// C: text.includes(\"word\")\n\nfunction hasWord(text, word) {\n  return // ovde\n}",
+    "tests": [
+      {
+        "name": "rec postoji u tekstu",
+        "code": "assert.equal(hasWord(\"dobar dan\", \"dan\"), true);"
+      },
+      {
+        "name": "rec ne postoji u tekstu",
+        "code": "assert.equal(hasWord(\"dobar dan\", \"noc\"), false);"
+      },
+      {
+        "name": "rec je deo duze reci",
+        "code": "assert.equal(hasWord(\"javascript\", \"script\"), true);"
+      }
+    ]
+  },
+  "answer": "function hasWord(text, word) {\n  return text.includes(word);\n}",
+  "explanation": "Tacna je varijanta B: `includes` se pise posle teksta u kome trazis, a u zagradi ide ono sto trazis. Varijanta A to okrece naopako, pa trazi ceo tekst unutar jedne reci. Varijanta C zbog navodnika trazi bukvalno slova \"word\", a ne vrednost promenljive `word`.",
+  "format": "mcq",
+  "id": "2026-11-29-vece",
+  "createdAt": "2026-11-29T20:06:41.619Z",
+  "slot": "vece"
+}
