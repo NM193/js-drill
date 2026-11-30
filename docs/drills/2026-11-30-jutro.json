@@ -1,0 +1,33 @@
+{
+  "topic": "string toUpperCase",
+  "lesson": {
+    "title": "toUpperCase: sve velikim slovima",
+    "body": "`toUpperCase()` vraca isti tekst, ali su sva slova velika. Pise se posle stringa, sa tackom i praznim zagradama na kraju, jer je to metoda (funkcija koja pripada vrednosti).\n\n```js\nconst city = \"beograd\";\nconst loud = city.toUpperCase();\n// loud je \"BEOGRAD\", city je i dalje \"beograd\"\n```\n\nOriginalni string se ne menja. Dobijas nov string i obicno ga sacuvas u promenljivu. Brojevi i znakovi ostaju isti, menjaju se samo slova. U praksi ovim pravis natpise na dugmetu, oznake ili promo kodove koji moraju biti velikim slovima."
+  },
+  "task": {
+    "title": "Napravi promo kod",
+    "brief": "Funkcija `toCode` dobija rec i treba da vrati istu rec napisanu velikim slovima. Upisi izraz umesto `// ovde`.\n\nPrimeri:\n- `toCode(\"leto\")` vraca `\"LETO\"`\n- `toCode(\"popust10\")` vraca `\"POPUST10\"`",
+    "signature": "function toCode(word)",
+    "starter": "function toCode(word) {\n  return // ovde\n}",
+    "tests": [
+      {
+        "name": "rec malim slovima postaje velika",
+        "code": "assert.equal(toCode(\"leto\"), \"LETO\");"
+      },
+      {
+        "name": "brojevi ostaju isti",
+        "code": "assert.equal(toCode(\"popust10\"), \"POPUST10\");"
+      },
+      {
+        "name": "mesana slova postaju sva velika",
+        "code": "assert.equal(toCode(\"Ana\"), \"ANA\");"
+      }
+    ]
+  },
+  "answer": "function toCode(word) {\n  return word.toUpperCase();\n}",
+  "explanation": "`word.toUpperCase()` uzima tekst iz parametra `word` i vraca nov string u kome su sva slova velika. Ne zaboravi zagrade na kraju: bez njih dobijas samu funkciju, a ne tekst. Cifre kao `10` nemaju veliko slovo, pa ostaju iste.",
+  "format": "challenge",
+  "id": "2026-11-30-jutro",
+  "createdAt": "2026-11-30T07:49:51.678Z",
+  "slot": "jutro"
+}

@@ -1,5 +1,12 @@
 [
   {
+    "id": "2026-11-30-jutro",
+    "createdAt": "2026-11-30T07:49:51.678Z",
+    "topic": "string toUpperCase",
+    "lessonTitle": "toUpperCase: sve velikim slovima",
+    "taskTitle": "Napravi promo kod"
+  },
+  {
     "id": "2026-11-29-vece",
     "createdAt": "2026-11-29T20:06:41.619Z",
     "topic": "string includes",
