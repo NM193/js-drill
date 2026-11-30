@@ -1,0 +1,33 @@
+{
+  "topic": "string split",
+  "lesson": {
+    "title": "split: od stringa do niza",
+    "body": "`split` sece string na delove i vraca **niz**, odnosno listu tih delova. U zagradu stavljas separator, to je znak po kome se sece.\n\n```js\nconst date = \"2026-11-30\";\nconst parts = date.split(\"-\");\n// parts je [\"2026\", \"11\", \"30\"]\n```\n\nSeparator mora da bude znak koji se stvarno nalazi u stringu. Ako ga nema, dobijas niz sa samo jednim elementom, a to je ceo string. U praksi se `split` koristi za tagove odvojene zarezom, delove datuma ili reci u recenici."
+  },
+  "task": {
+    "title": "Popravi separator",
+    "brief": "Kod treba da napravi niz `fruits` od tri voca, ali sece po pogresnom znaku. Popravi liniju oznacenu sa `// ovde`. Primer 1: \"a,b\".split(\",\") daje [\"a\", \"b\"]. Primer 2: \"jabuka,kruska,sljiva\" treba da da [\"jabuka\", \"kruska\", \"sljiva\"], pa je `count` jednako 3.",
+    "signature": "const fruits, const count",
+    "starter": "const text = \"jabuka,kruska,sljiva\";\nconst fruits = text.split(\" \"); // ovde\nconst count = fruits.length;",
+    "tests": [
+      {
+        "name": "fruits sadrzi tri voca",
+        "code": "assert.deepEqual(fruits, [\"jabuka\", \"kruska\", \"sljiva\"]);"
+      },
+      {
+        "name": "count je 3",
+        "code": "assert.equal(count, 3);"
+      },
+      {
+        "name": "prvi element je jabuka",
+        "code": "assert.equal(fruits[0], \"jabuka\");"
+      }
+    ]
+  },
+  "answer": "const text = \"jabuka,kruska,sljiva\";\nconst fruits = text.split(\",\");\nconst count = fruits.length;",
+  "explanation": "Stari kod je secao po razmaku, a u stringu nema razmaka. Zato je `split` vratio niz sa jednim elementom, celim stringom. Delove ovde razdvaja zarez, pa sa `split(\",\")` dobijas tri odvojena voca.",
+  "format": "debug",
+  "id": "2026-11-30-vece",
+  "createdAt": "2026-11-30T19:00:34.030Z",
+  "slot": "vece"
+}

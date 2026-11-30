@@ -1,5 +1,12 @@
 [
   {
+    "id": "2026-11-30-vece",
+    "createdAt": "2026-11-30T19:00:34.030Z",
+    "topic": "string split",
+    "lessonTitle": "split: od stringa do niza",
+    "taskTitle": "Popravi separator"
+  },
+  {
     "id": "2026-11-30-jutro",
     "createdAt": "2026-11-30T07:49:51.678Z",
     "topic": "string toUpperCase",
