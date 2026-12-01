@@ -1,0 +1,33 @@
+{
+  "topic": "niz indeksi",
+  "lesson": {
+    "title": "Indeksi niza krecu od nule",
+    "body": "Niz je lista vrednosti u uglastim zagradama. Svaki element ima svoj redni broj koji se zove **indeks**. Brojanje uvek krece od 0, a ne od 1. Element vadis tako sto indeks napises u uglaste zagrade iza imena niza:\n\n```js\nconst fruits = [\"jabuka\", \"kruska\", \"sljiva\"];\nfruits[0]; // \"jabuka\"\nfruits[1]; // \"kruska\"\n```\n\nU praksi ovo koristis stalno, na primer kad ti server vrati listu korisnika, a tebi treba prvi ili drugi. Ako trazis indeks koji ne postoji, dobijes `undefined`."
+  },
+  "task": {
+    "title": "Izvadi drugi element",
+    "brief": "Funkcija `getSecond` treba da vrati drugi element niza. Izaberi tacnu varijantu (A, B ili C) i upisi je posle `return`. Primeri: `getSecond([\"a\", \"b\", \"c\"])` vraca `\"b\"`, a `getSecond([10, 20, 30])` vraca `20`.",
+    "signature": "function getSecond(items)",
+    "starter": "// A: items[2]\n// B: items[1]\n// C: items[0]\n\nfunction getSecond(items) {\n  return // ovde\n}",
+    "tests": [
+      {
+        "name": "vraca drugo slovo",
+        "code": "assert.equal(getSecond([\"a\", \"b\", \"c\"]), \"b\");"
+      },
+      {
+        "name": "radi i sa brojevima",
+        "code": "assert.equal(getSecond([10, 20, 30]), 20);"
+      },
+      {
+        "name": "radi i sa nizom od dva elementa",
+        "code": "assert.equal(getSecond([\"jabuka\", \"kruska\"]), \"kruska\");"
+      }
+    ]
+  },
+  "answer": "function getSecond(items) {\n  return items[1];\n}",
+  "explanation": "Indeksi krecu od 0, pa je prvi element `items[0]`, a drugi `items[1]`. Varijanta A vraca treci element, a C prvi. Zato je tacna varijanta B.",
+  "format": "mcq",
+  "id": "2026-12-01-jutro",
+  "createdAt": "2026-12-01T08:57:35.797Z",
+  "slot": "jutro"
+}

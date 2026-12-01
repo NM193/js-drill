@@ -1,5 +1,12 @@
 [
   {
+    "id": "2026-12-01-jutro",
+    "createdAt": "2026-12-01T08:57:35.797Z",
+    "topic": "niz indeksi",
+    "lessonTitle": "Indeksi niza krecu od nule",
+    "taskTitle": "Izvadi drugi element"
+  },
+  {
     "id": "2026-11-30-vece",
     "createdAt": "2026-11-30T19:00:34.030Z",
     "topic": "string split",
