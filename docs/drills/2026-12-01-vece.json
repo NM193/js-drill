@@ -1,0 +1,33 @@
+{
+  "topic": "niz length",
+  "lesson": {
+    "title": "Koliko elemenata ima niz",
+    "body": "Niz uvek zna koliko elemenata ima. Taj broj dobijas preko `length` (svojstvo, tj. vrednost koja pripada nizu). Pises ime niza, tacku i `length`, bez zagrada.\n\n```js\nconst fruits = [\"jabuka\", \"kruska\", \"sljiva\"];\nconsole.log(fruits.length); // 3\nconst empty = [];\nconsole.log(empty.length); // 0\n```\n\nPrazan niz ima `length` jednak `0`. U praksi ti treba kad prikazujes \"Imas 3 poruke\" ili kad proveravas da li je korpa prazna."
+  },
+  "task": {
+    "title": "Prebroj stvari u korpi",
+    "brief": "Dopuni funkciju `countItems` tako da vrati koliko elemenata ima niz `items`. Primer 1: `countItems([\"hleb\", \"mleko\", \"jaja\"])` vraca `3`. Primer 2: `countItems([])` vraca `0`.",
+    "signature": "function countItems(items)",
+    "starter": "function countItems(items) {\n  return // ovde\n}",
+    "tests": [
+      {
+        "name": "niz sa tri elementa vraca 3",
+        "code": "assert.equal(countItems([\"hleb\", \"mleko\", \"jaja\"]), 3);"
+      },
+      {
+        "name": "prazan niz vraca 0",
+        "code": "assert.equal(countItems([]), 0);"
+      },
+      {
+        "name": "niz sa jednim elementom vraca 1",
+        "code": "assert.equal(countItems([\"sir\"]), 1);"
+      }
+    ]
+  },
+  "answer": "function countItems(items) {\n  return items.length;\n}",
+  "explanation": "`items.length` vraca broj elemenata u nizu koji je prosledjen funkciji. Za prazan niz to je `0`, pa ne treba nikakva posebna provera. Pazi da nema zagrada, jer je `length` svojstvo, a ne funkcija.",
+  "format": "challenge",
+  "id": "2026-12-01-vece",
+  "createdAt": "2026-12-01T19:00:29.750Z",
+  "slot": "vece"
+}
