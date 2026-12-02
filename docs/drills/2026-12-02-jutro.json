@@ -1,0 +1,33 @@
+{
+  "topic": "niz push",
+  "lesson": {
+    "title": "Dodavanje na kraj niza: push",
+    "body": "`push` dodaje novi element na kraj niza. Ne pravi novi niz, nego menja postojeci, pa on postaje duzi za jedan. Radi i kad je niz napravljen sa `const`, jer `const` samo zabranjuje da promenljivoj dodelis neki drugi niz.\n\n```js\nconst fruits = [\"jabuka\", \"kruska\"];\nfruits.push(\"sljiva\");\nconsole.log(fruits); // [\"jabuka\", \"kruska\", \"sljiva\"]\n```\n\nU praksi ovako dodajes stavku u korpu, novu poruku u chat ili novi zadatak u listu. Za razliku od upisa preko indeksa, `push` nikad ne brise element koji je vec u nizu."
+  },
+  "task": {
+    "title": "Popravi dodavanje u korpu",
+    "brief": "Kod treba da doda \"jaja\" na kraj korpe, ali umesto toga brise \"hleb\" i stavlja \"jaja\" na njegovo mesto. Ispravi liniju sa `// ovde` tako da se \"jaja\" dodaju na kraj.\n\nPrimer 1: pre je `cart` = `[\"hleb\", \"mleko\"]`, posle treba da bude `[\"hleb\", \"mleko\", \"jaja\"]`.\nPrimer 2: posle ispravke `cart[0]` je i dalje `\"hleb\"`, a `cart.length` je `3`.",
+    "signature": "const cart",
+    "starter": "const cart = [\"hleb\", \"mleko\"];\ncart[0] = \"jaja\"; // ovde\n// cart treba da bude [\"hleb\", \"mleko\", \"jaja\"]",
+    "tests": [
+      {
+        "name": "jaja su dodata na kraj korpe",
+        "code": "assert.deepEqual(cart, [\"hleb\", \"mleko\", \"jaja\"]);"
+      },
+      {
+        "name": "hleb je i dalje prvi",
+        "code": "assert.equal(cart[0], \"hleb\");"
+      },
+      {
+        "name": "korpa ima 3 stavke",
+        "code": "assert.equal(cart.length, 3);"
+      }
+    ]
+  },
+  "answer": "const cart = [\"hleb\", \"mleko\"];\ncart.push(\"jaja\");",
+  "explanation": "`cart[0] = \"jaja\"` upisuje na mesto sa indeksom 0, pa brise \"hleb\" i stavlja \"jaja\" na njegovo mesto. `push` uvek dodaje na kraj niza i ne dira elemente koji su vec tu. Zato korpa posle ispravke ima tri stavke.",
+  "format": "debug",
+  "id": "2026-12-02-jutro",
+  "createdAt": "2026-12-02T09:45:35.782Z",
+  "slot": "jutro"
+}

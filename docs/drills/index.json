@@ -1,5 +1,12 @@
 [
   {
+    "id": "2026-12-02-jutro",
+    "createdAt": "2026-12-02T09:45:35.782Z",
+    "topic": "niz push",
+    "lessonTitle": "Dodavanje na kraj niza: push",
+    "taskTitle": "Popravi dodavanje u korpu"
+  },
+  {
     "id": "2026-12-01-vece",
     "createdAt": "2026-12-01T19:00:29.750Z",
     "topic": "niz length",
