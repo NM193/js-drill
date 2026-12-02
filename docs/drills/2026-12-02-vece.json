@@ -1,0 +1,33 @@
+{
+  "topic": "niz at",
+  "lesson": {
+    "title": "Niz: metoda at",
+    "body": "`at` je metoda niza koja vraća element sa zadate pozicije, isto kao uglaste zagrade. Metoda je funkcija koja pripada nekoj vrednosti i poziva se preko tačke, na primer `fruits.at(0)`. Razlika je u tome što `at` prima i negativan broj. Tada broji od kraja niza, pa `-1` znači poslednji element. To je zgodno kad ti treba poslednja poruka, poslednja porudžbina ili poslednji unos, a ne znaš koliko je niz dugačak.\n\n```js\nconst fruits = [\"jabuka\", \"kruska\", \"sljiva\"];\nfruits.at(0);  // \"jabuka\"\nfruits.at(-1); // \"sljiva\"\n```"
+  },
+  "task": {
+    "title": "Poslednji element niza",
+    "brief": "Funkcija `last` prima niz i vraća njegov poslednji element. Izaberi tačnu varijantu (A, B ili C) i upiši je u funkciju umesto `// ovde`. Primeri: `last([10, 20, 30])` vraća `30`, a `last([\"a\", \"b\"])` vraća `\"b\"`.",
+    "signature": "function last(arr)",
+    "starter": "// A: return arr.at(0);\n// B: return arr.at(-1);\n// C: return arr.at(arr.length);\n\nfunction last(arr) {\n  // ovde\n}",
+    "tests": [
+      {
+        "name": "vraca poslednji broj",
+        "code": "assert.equal(last([10, 20, 30]), 30);"
+      },
+      {
+        "name": "vraca poslednji string",
+        "code": "assert.equal(last([\"a\", \"b\"]), \"b\");"
+      },
+      {
+        "name": "radi i za niz od jednog elementa",
+        "code": "assert.equal(last([7]), 7);"
+      }
+    ]
+  },
+  "answer": "function last(arr) {\n  return arr.at(-1);\n}",
+  "explanation": "`at(-1)` broji od kraja, pa uvek vraća poslednji element, koliko god da je niz dugačak. Varijanta A vraća prvi element, jer pozicije počinju od nule. Varijanta C traži poziciju `arr.length`, koja ne postoji jer je poslednja pozicija `arr.length - 1`, pa dobija `undefined`.",
+  "format": "mcq",
+  "id": "2026-12-02-vece",
+  "createdAt": "2026-12-02T19:06:26.832Z",
+  "slot": "vece"
+}
