@@ -1,5 +1,12 @@
 [
   {
+    "id": "2026-12-03-jutro",
+    "createdAt": "2026-12-03T08:45:08.877Z",
+    "topic": "petlja for...of",
+    "lessonTitle": "Petlja for...of: svaki element redom",
+    "taskTitle": "Saberi cene u korpi"
+  },
+  {
     "id": "2026-12-02-vece",
     "createdAt": "2026-12-02T19:06:26.832Z",
     "topic": "niz at",

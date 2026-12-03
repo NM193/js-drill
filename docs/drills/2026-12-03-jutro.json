@@ -1,0 +1,29 @@
+{
+  "topic": "petlja for...of",
+  "lesson": {
+    "title": "Petlja for...of: svaki element redom",
+    "body": "**Petlja** je kod koji se izvrši više puta zaredom. `for...of` prolazi kroz niz i izvrši kod u vitičastim zagradama `{ }` jednom za svaki element. U svakom krugu promenljiva posle `const` dobija sledeći element niza, od prvog do poslednjeg.\n\n```js\nlet text = '';\nfor (const letter of ['a', 'b', 'c']) {\n  text = text + letter;\n}\n```\n\nPosle petlje `text` je `'abc'`, jer je u svakom krugu na staru vrednost dodat novi element. U praksi tako sabiraš cene u korpi, brojiš stavke ili obradiš svaki red iz liste koju ti vrati server."
+  },
+  "task": {
+    "title": "Saberi cene u korpi",
+    "brief": "Unutar petlje dodaj trenutnu cenu `price` na `total`, tako da posle petlje `total` bude zbir svih cena. Primeri: za `[120, 80, 300]` total je `500`. Za `[5, 10, 15]` total bi bio `30`.",
+    "signature": "const prices, let total",
+    "starter": "const prices = [120, 80, 300];\nlet total = 0;\nfor (const price of prices) {\n  // ovde\n}",
+    "tests": [
+      {
+        "name": "total je zbir svih cena",
+        "code": "assert.equal(total, 500);"
+      },
+      {
+        "name": "niz prices ostaje isti",
+        "code": "assert.deepEqual(prices, [120, 80, 300]);"
+      }
+    ]
+  },
+  "answer": "const prices = [120, 80, 300];\nlet total = 0;\nfor (const price of prices) {\n  total = total + price;\n}",
+  "explanation": "Petlja se izvrši tri puta, a `price` je redom 120, 80 i 300. Linija `total = total + price` svaki put uzme staru vrednost `total` i doda trenutnu cenu, pa ide 0 → 120 → 200 → 500. Zato je `total` deklarisan sa `let`: menja se u svakom krugu.",
+  "format": "challenge",
+  "id": "2026-12-03-jutro",
+  "createdAt": "2026-12-03T08:45:08.877Z",
+  "slot": "jutro"
+}
