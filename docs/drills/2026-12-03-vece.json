@@ -1,0 +1,29 @@
+{
+  "topic": "petlja for",
+  "lesson": {
+    "title": "Petlja for: ponovi tačan broj puta",
+    "body": "Petlja `for` ponavlja isti kod više puta, dok god je uslov tačan. Ima tri dela u zagradi, odvojena tačka-zarezom: **početak** (`let i = 1`), **uslov** (`i <= 3`) i **korak** (`i++`, što znači „povećaj `i` za 1”).\n\n```js\nfor (let i = 1; i <= 3; i++) {\n  console.log(i);\n}\n// ispisuje 1, 2, 3\n```\n\nUslov `i <= 3` znači „dok je `i` manje ili jednako 3”, pa se i broj 3 uračuna. Da piše `i < 3`, petlja bi stala na 2. Za razliku od `for...of`, ovde sam vodiš brojač, pa je `for` zgodan kad nešto treba ponoviti tačan broj puta ili kad ti treba sam redni broj."
+  },
+  "task": {
+    "title": "Popravi petlju koja preskače 5",
+    "brief": "Kod treba da sabere brojeve od 1 do 5 u `total` i da u `count` izbroji koliko puta se petlja izvršila. Trenutno preskače broj 5. Popravi uslov u liniji sa `// ovde`.\n\nSada: `total` je 10, `count` je 4.\nPosle popravke: `total` je 15, `count` je 5.",
+    "signature": "let total, let count",
+    "starter": "let total = 0;\nlet count = 0;\nfor (let i = 1; i < 5; i++) { // ovde\n  total = total + i;\n  count = count + 1;\n}",
+    "tests": [
+      {
+        "name": "total je zbir brojeva od 1 do 5, tj. 15",
+        "code": "assert.equal(total, 15);"
+      },
+      {
+        "name": "petlja se izvrsila tacno 5 puta",
+        "code": "assert.equal(count, 5);"
+      }
+    ]
+  },
+  "answer": "let total = 0;\nlet count = 0;\nfor (let i = 1; i <= 5; i++) {\n  total = total + i;\n  count = count + 1;\n}",
+  "explanation": "Uslov `i < 5` prestaje da važi čim `i` postane 5, pa se 5 nikad ne doda. Sa `i <= 5` petlja se izvrši i za 5, pa je zbir 1+2+3+4+5 = 15. Ova greška „za jedan” je najčešći bag kod `for` petlje, zato uvek proveri da li granica treba da bude uključena.",
+  "format": "debug",
+  "id": "2026-12-03-vece",
+  "createdAt": "2026-12-03T19:00:39.405Z",
+  "slot": "vece"
+}
