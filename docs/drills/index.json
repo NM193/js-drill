@@ -1,5 +1,12 @@
 [
   {
+    "id": "2026-12-04-vece",
+    "createdAt": "2026-12-04T19:00:47.938Z",
+    "topic": "map",
+    "lessonTitle": "map: novi niz od postojeceg",
+    "taskTitle": "Dodaj postarinu na svaku cenu"
+  },
+  {
     "id": "2026-12-04-jutro",
     "createdAt": "2026-12-04T07:14:16.810Z",
     "topic": "forEach",

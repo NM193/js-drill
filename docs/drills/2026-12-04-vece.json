@@ -1,0 +1,33 @@
+{
+  "topic": "map",
+  "lesson": {
+    "title": "map: novi niz od postojeceg",
+    "body": "`map` prolazi kroz niz i od svakog elementa napravi novu vrednost. Sve nove vrednosti skupi u **novi niz** iste duzine i vrati ga. Funkcija koju mu das mora da vrati novu vrednost za jedan element:\n\n```js\nconst prices = [10, 20, 30];\nconst doubled = prices.map((p) => p * 2);\n// doubled je [20, 40, 60], prices je i dalje [10, 20, 30]\n```\n\n`forEach` vraca `undefined`, a `map` vraca novi niz i ne menja stari. U praksi ga koristis kad od jednog spiska treba da napravis drugi, na primer kad svim cenama dodajes porez."
+  },
+  "task": {
+    "title": "Dodaj postarinu na svaku cenu",
+    "brief": "Funkcija `addShipping` dobija niz cena. Treba da vrati **novi** niz u kome je svaka cena veca za 50. Umesto `// ovde` upisi izraz sa `map`. Primeri: `addShipping([100, 250, 40])` vraca `[150, 300, 90]`, a `addShipping([0])` vraca `[50]`.",
+    "signature": "function addShipping(prices)",
+    "starter": "function addShipping(prices) {\n  const result = // ovde\n  return result;\n}",
+    "tests": [
+      {
+        "name": "dodaje 50 na tri cene",
+        "code": "assert.deepEqual(addShipping([100, 250, 40]), [150, 300, 90]);"
+      },
+      {
+        "name": "radi i za jednu cenu",
+        "code": "assert.deepEqual(addShipping([0]), [50]);"
+      },
+      {
+        "name": "originalni niz ostaje isti",
+        "code": "const original = [10, 20];\naddShipping(original);\nassert.deepEqual(original, [10, 20]);"
+      }
+    ]
+  },
+  "answer": "function addShipping(prices) {\n  const result = prices.map((price) => price + 50);\n  return result;\n}",
+  "explanation": "`map` pozove arrow funkciju za svaku cenu, a ona vrati tu cenu uvecanu za 50. Od tih vrednosti `map` napravi novi niz iste duzine i vrati ga, pa ga cuvamo u `result`. Originalni niz `prices` se pri tome ne menja.",
+  "format": "challenge",
+  "id": "2026-12-04-vece",
+  "createdAt": "2026-12-04T19:00:47.938Z",
+  "slot": "vece"
+}
