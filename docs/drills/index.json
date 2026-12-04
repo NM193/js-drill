@@ -1,5 +1,12 @@
 [
   {
+    "id": "2026-12-04-jutro",
+    "createdAt": "2026-12-04T07:14:16.810Z",
+    "topic": "forEach",
+    "lessonTitle": "forEach: prolazak kroz niz",
+    "taskTitle": "Saberi brojeve sa forEach"
+  },
+  {
     "id": "2026-12-03-vece",
     "createdAt": "2026-12-03T19:00:39.405Z",
     "topic": "petlja for",

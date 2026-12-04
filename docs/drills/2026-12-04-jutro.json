@@ -1,0 +1,33 @@
+{
+  "topic": "forEach",
+  "lesson": {
+    "title": "forEach: prolazak kroz niz",
+    "body": "`forEach` prolazi kroz niz i za svaki element pozove funkciju koju mu das. Ne treba ti brojac kao u `for` petlji, jer element stize direktno kao parametar funkcije:\n\n```js\nconst prices = [100, 250];\nprices.forEach((p) => {\n  console.log(p);\n});\n```\n\nOvo ispise 100, pa 250. Vazno: `forEach` ne vraca nista, tacnije vraca `undefined` (vrednost koja znaci \"nema vrednosti\"). Zato, ako hoces da nesto saberes, menjas `let` promenljivu koju si napravio pre `forEach`. U praksi ga koristis kad za svaki element treba nesto da uradis, na primer da ga ispises ili dodas u zbir."
+  },
+  "task": {
+    "title": "Saberi brojeve sa forEach",
+    "brief": "Funkcija `sumAll` treba da vrati zbir svih brojeva u nizu. Izaberi tacnu varijantu (A, B ili C) i upisi je umesto `// ovde`. Primeri: `sumAll([1, 2, 3])` vraca `6`, a `sumAll([10, 5])` vraca `15`.",
+    "signature": "function sumAll(numbers)",
+    "starter": "// A: numbers.forEach((n) => { total = total + n; });\n// B: total = numbers.forEach((n) => n);\n// C: numbers.forEach((n) => { total = n; });\n\nfunction sumAll(numbers) {\n  let total = 0;\n  // ovde\n  return total;\n}",
+    "tests": [
+      {
+        "name": "sabira tri broja",
+        "code": "assert.equal(sumAll([1, 2, 3]), 6);"
+      },
+      {
+        "name": "sabira dva broja",
+        "code": "assert.equal(sumAll([10, 5]), 15);"
+      },
+      {
+        "name": "prazan niz daje 0",
+        "code": "assert.equal(sumAll([]), 0);"
+      }
+    ]
+  },
+  "answer": "function sumAll(numbers) {\n  let total = 0;\n  numbers.forEach((n) => { total = total + n; });\n  return total;\n}",
+  "explanation": "Tacna je varijanta A: za svaki broj dodaje njegovu vrednost na `total`, koji je napravljen pre `forEach`. B ne radi jer `forEach` uvek vraca `undefined`, pa bi i `total` postao `undefined`. C svaki put prepise `total`, pa na kraju ostane samo poslednji broj.",
+  "format": "mcq",
+  "id": "2026-12-04-jutro",
+  "createdAt": "2026-12-04T07:14:16.810Z",
+  "slot": "jutro"
+}
