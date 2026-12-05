@@ -1,5 +1,12 @@
 [
   {
+    "id": "2026-12-05-jutro",
+    "createdAt": "2026-12-05T11:19:56.640Z",
+    "topic": "filter",
+    "lessonTitle": "filter: izdvajanje po uslovu",
+    "taskTitle": "Popravi izdvajanje punoletnih"
+  },
+  {
     "id": "2026-12-04-vece",
     "createdAt": "2026-12-04T19:00:47.938Z",
     "topic": "map",

@@ -1,0 +1,33 @@
+{
+  "topic": "filter",
+  "lesson": {
+    "title": "filter: izdvajanje po uslovu",
+    "body": "`filter` pravi **novi niz** samo od elemenata koji ispunjavaju uslov. Das mu funkciju koja za svaki element vraca `true` ili `false`. Ako vrati `true`, element ostaje, a ako vrati `false`, izbacuje se. Originalni niz se ne menja. U praksi tako izdvajas, na primer, samo aktivne korisnike ili proizvode ispod neke cene.\n\n```js\nconst prices = [5, 12, 8, 20];\nconst cheap = prices.filter(price => price < 10);\n// cheap je [5, 8]\n```"
+  },
+  "task": {
+    "title": "Popravi izdvajanje punoletnih",
+    "brief": "Kod treba da napravi niz `adults` samo sa godinama koje su 18 ili vise. Umesto toga dobija se `[false, true, false, true]`. Ispravi liniju oznacenu sa `// ovde`. Primer 1: od `[12, 25, 17, 40]` treba da dobijes `[25, 40]`. Primer 2: od `[30, 5]` dobio bi `[30]`.",
+    "signature": "const adults",
+    "starter": "const ages = [12, 25, 17, 40];\n// zelimo samo godine 18 ili vise\nconst adults = ages.map(age => age >= 18); // ovde",
+    "tests": [
+      {
+        "name": "adults sadrzi samo godine 18 ili vise",
+        "code": "assert.deepEqual(adults, [25, 40]);"
+      },
+      {
+        "name": "adults ima tacno 2 elementa",
+        "code": "assert.equal(adults.length, 2);"
+      },
+      {
+        "name": "originalni niz ages je nepromenjen",
+        "code": "assert.deepEqual(ages, [12, 25, 17, 40]);"
+      }
+    ]
+  },
+  "answer": "const ages = [12, 25, 17, 40];\n// zelimo samo godine 18 ili vise\nconst adults = ages.filter(age => age >= 18);",
+  "explanation": "`map` pretvara svaki element u nesto novo, pa je od svake godine napravio `true` ili `false`. `filter` koristi taj `true` ili `false` kao odluku da li element ostaje u novom nizu. Zato kad zamenis `map` sa `filter`, dobijas `[25, 40]`.",
+  "format": "debug",
+  "id": "2026-12-05-jutro",
+  "createdAt": "2026-12-05T11:19:56.640Z",
+  "slot": "jutro"
+}
